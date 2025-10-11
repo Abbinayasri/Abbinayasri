@@ -1,4 +1,5 @@
-# 👋 Hi, I'm Abbinaya Sri  
+#  Hello, I'm Abbinaya <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">
+
 
 🎨 **Designer | UI/UX Enthusiast | Web Developer | Full Stack Learner**  
 
@@ -30,7 +31,7 @@ I enjoy transforming ideas into thoughtful visuals and functional prototypes tha
 
 ---
 
-## 💬 Let’s Connect
+## Let’s Connect
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolioabbi.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abbinaya-sri-s-725244259/)
 [![Behance](https://img.shields.io/badge/Behance-1769ff?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/abbinayasris24)
