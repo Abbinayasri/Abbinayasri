@@ -1,4 +1,4 @@
-#  Hello, I'm Abbinaya <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">
+#  Hi, I'm Abbinaya sri<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">
 
 
 🎨 **Designer | UI/UX Enthusiast | Web Developer | Full Stack Learner**  
