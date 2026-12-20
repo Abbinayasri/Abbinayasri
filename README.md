@@ -6,7 +6,7 @@
 I'm passionate about creating **immersive and user-centered digital experiences** that merge design, interaction, and emerging technologies.  
 I enjoy transforming ideas into thoughtful visuals and functional prototypes that make technology feel more human.  
 
-🌐 **Check out my portfolio:** [portfolioabbi.vercel.app](https://portfolioabbi.vercel.app/)
+🌐 **Check out my portfolio:** [portfolioabbi.vercel.app](https://abbinayasri.netlify.app/)
 
 ---
 
